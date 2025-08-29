@@ -1,2 +1,1 @@
-# template_helm
-Template repository for helm charts
+# Template repository for helm charts
